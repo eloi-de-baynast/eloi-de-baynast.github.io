@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://eloi-de-baynast.github.io/sitemap.xml

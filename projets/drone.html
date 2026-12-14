@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Drone Gadz&#x27;Air · Dassault UAV Challenge · Eloi de Baynast</title>
+  <meta name="description" content="Le Dassault UAV Challenge invite des écoles d&#x27;ingénieurs à concevoir un drone capable de missions autonomes. Avec l&#x27;équipe Gadz&#x27;Air, partie de zéro, j&#x27;ai p">
+  <!-- Aperçu de partage (LinkedIn, mail, messageries) -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Drone Gadz&#x27;Air · Dassault UAV Challenge · Eloi de Baynast">
+  <meta property="og:description" content="Le Dassault UAV Challenge invite des écoles d&#x27;ingénieurs à concevoir un drone capable de missions autonomes. Avec l&#x27;équipe Gadz&#x27;Air, partie de zéro, j&#x27;ai p">
+  <meta property="og:image" content="https://eloi-de-baynast.github.io/img/og-image.jpg">
+  <meta property="og:url" content="https://eloi-de-baynast.github.io/">
+  <meta property="og:locale" content="fr_FR">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Caveat:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<header class="topbar">
+  <a href="../index.html#accueil" class="brand">Eloi de Baynast<span>.</span></a>
+  <nav id="sidebar" aria-label="Navigation principale">
+    <ul class="nav-list">
+      <li><a href="../index.html#projets">Projets</a></li>
+      <li><a href="../index.html#apropos">À propos</a></li>
+      <li><a href="../index.html#competences">Compétences</a></li>
+      <li><a href="../index.html#parcours">Parcours</a></li>
+      <li><a href="../index.html#contact">Contact</a></li>
+    </ul>
+    <a href="../cv-eloi-de-baynast.pdf" class="btn btn-small" target="_blank" rel="noopener">Mon CV</a>
+  </nav>
+  <button class="menu-toggle" id="menuToggle" aria-label="Ouvrir le menu" aria-expanded="false"><span></span><span></span></button>
+</header>
+
+<main class="case">
+  <a class="case-back" href="../index.html#projets">← Tous les projets</a>
+  <header class="case-head">
+    <p class="prj-meta">PRJ-01 · Aéronautique · 2025 – 2026</p>
+    <h1>Drone Gadz'Air · Dassault UAV Challenge</h1>
+    <p class="case-intro">Le Dassault UAV Challenge invite des écoles d'ingénieurs à concevoir un drone capable de missions autonomes. Avec l'équipe Gadz'Air, partie de zéro, j'ai porté à la fois la direction du projet et le développement de l'intelligence artificielle embarquée.</p>
+    <ul class="tags"><li>Python</li><li>YOLOv8</li><li>OpenCV</li><li>ArduPilot</li><li>Mission Planner</li><li>Raspberry Pi</li><li>Impression 3D</li></ul>
+  </header>
+
+  <figure class="prj-photo prj-photo--doc case-hero">
+    <img src="../img/drone-cao.jpg" alt="Modèle CAO du drone quadrirotor Gadz&#x27;Air" width="962" height="809">
+    <figcaption>Maquette CAO du drone</figcaption>
+  </figure>
+
+  <section class="case-block">
+    <h2 class="case-h">En chiffres</h2>
+    <div class="stats stats--4">
+      <div><strong>10</strong><span>élèves dans l'équipe</span></div>
+      <div><strong>< 1 000 €</strong><span>de budget total</span></div>
+      <div><strong>YOLOv8n</strong><span>détection d'objets</span></div>
+      <div><strong>4</strong><span>bras, 4 moteurs</span></div>
+    </div>
+  </section>
+
+  <section class="case-block case-cols">
+    <div>
+      <h2 class="case-h">Le défi</h2>
+      <p>Le cahier des charges de Dassault impose un drone conforme à la réglementation DGAC, avec interrupteur d'arrêt d'urgence, une perte de signal qui ne doit jamais entraîner la perte de l'appareil, et le suivi d'une trajectoire dans une enveloppe de 3 mètres, en vol entièrement autonome. Le tout pour moins de 1 000 € (500 € de l'école, 500 € de Dassault en cas de sélection).</p>
+      <dl class="prj-body">
+        <div><dt>Rôle</dt><dd>Chef de projet : direction de l'équipe et développement de l'IA embarquée.</dd></div>
+        <div><dt>Résultat</dt><dd>Cahier des charges, architecture et budget validés ; modules d'IA prêts à intégrer, vol autonome simulé sous ArduPilot, structure imprimée en 3D.</dd></div>
+      </dl>
+    </div>
+    <div>
+      <h2 class="case-h">Ce que j'ai fait</h2>
+      <ol class="case-steps">
+        <li><strong>Organisation de l'équipe</strong> : répartition des tâches, planning prévisionnel et suivi des rendus jusqu'à la passation à la seconde équipe du campus.</li>
+        <li><strong>Architecture électronique</strong> : contrôleur de vol RadioLink PIX6 sous ArduPilot, configuré avec Mission Planner (MAVLink) ; une Raspberry Pi 4 embarquée gère la partie « intelligente » pendant que le contrôleur garde le pilotage et la sécurité.</li>
+        <li><strong>IA embarquée</strong> : détection et classement des objets avec YOLOv8n, puis un module qui compare deux images successives pour repérer ce qui se rapproche trop vite et juger si un obstacle est dangereux.</li>
+        <li><strong>Simulation avant construction</strong> : tests dans AirSim (Unreal Engine) pour entraîner l'IA sans construire plusieurs drones.</li>
+        <li><strong>Structure</strong> : bras modélisés comme des poutres pour l'étude de résistance des matériaux, pièces imprimées en 3D.</li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="case-block">
+    <h2 class="case-h">Difficultés et solutions</h2>
+    <div class="hards">
+      <div class="hard"><p><span>Problème</span>L'IA est trop lourde pour une Raspberry Pi.</p><p><span>Solution</span>Tests sur une carte NVIDIA Jetson prêtée par notre enseignant, avant de décider de l'investissement définitif.</p></div>
+      <div class="hard"><p><span>Problème</span>Un budget de 1 000 € ne permet pas de casser des prototypes.</p><p><span>Solution</span>Validation en simulation et sur le flux vidéo d'un téléphone avant toute intégration sur le drone.</p></div>
+      <div class="hard"><p><span>Problème</span>Beaucoup de chantiers en parallèle.</p><p><span>Solution</span>Prioriser la brique la plus risquée, l'IA, et la lancer en premier.</p></div>
+    </div>
+  </section>
+
+  <section class="case-block">
+    <h2 class="case-h">En images</h2>
+    <div class="case-gallery">
+      <figure><img src="../img/projets/drone-cao-2.jpg" alt="Proposition d&#x27;architecture du drone en CAO" loading="lazy"><figcaption>Architecture en CAO</figcaption></figure>
+      <figure><img src="../img/projets/drone-bras.jpg" alt="Efforts subis par un bras du drone : flexion et torsion dues au moteur" loading="lazy"><figcaption>Étude des efforts sur un bras</figcaption></figure>
+      <figure><img src="../img/projets/drone-ia-arbre.jpg" alt="Arbre de décision de l&#x27;IA du drone" loading="lazy"><figcaption>Arbre de décision de l'IA</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="case-block">
+    <p class="prj-takeaway prj-takeaway--big"><span>Ce que j'en retiens</span>Piloter 10 personnes, arbitrer les choix techniques sous un budget de 1 000 € et attaquer en premier la brique la plus risquée : l'IA.</p>
+    <div class="contact-links"><a class="btn btn-ghost" href="../rapports/drone-gadzair.pdf" target="_blank" rel="noopener">Rapport (PDF) ↗</a><a class="btn btn-primary" href="mailto:eloidebaynast@gmail.com">eloidebaynast@gmail.com <span>→</span></a></div>
+  </section>
+
+  <nav class="case-nav" aria-label="Projet précédent / Projet suivant">
+    <a href="turbine.html"><span>← Projet précédent</span>Turbine Tesla : du modèle réduit à l'échelle industrielle</a>
+    <a href="reducteur.html"><span>Projet suivant →</span>Réducteur industriel 11,5 kW</a>
+  </nav>
+  <footer class="foot">© 2026 Eloi de Baynast · <a href="../mentions-legales.html">Mentions légales</a></footer>
+</main>
+
+<script src="../js/main.js"></script>
+</body>
+</html>
